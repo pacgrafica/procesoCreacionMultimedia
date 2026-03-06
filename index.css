@@ -1,0 +1,15 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+    }
+header {
+    background-color: #0FC2C0;
+}
+nav {
+   
+}
+aside {
+    background-color: #008F8C;
+    color: aliceblue;
+}
